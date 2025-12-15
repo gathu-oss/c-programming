@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1762371309 source:c:\users\ben\documents\gathu.c\gathu\main.c
+	<stdio.h>
+	<stdlib.h>
+
